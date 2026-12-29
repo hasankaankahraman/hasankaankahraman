@@ -1,11 +1,11 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Hasan Kaan Kahraman. Apps for every screen.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.svg">
+  <img src="assets/title-light.svg" width="100%" alt="Hasan Kaan Kahraman. Apps for every screen.">
 </picture>
 
-I’m a mobile developer in Turkey. I work mostly with Flutter,<br>
+I’m a mobile developer in Turkey. I work mostly with Flutter,
 and with Swift and Kotlin when an app needs to get closer to the system.
 
 [Website](https://kaanstudio.com.tr) &nbsp;&nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/hasankaan/) &nbsp;&nbsp;&nbsp; [X](https://x.com/k44nkahraman) &nbsp;&nbsp;&nbsp; [Instagram](https://instagram.com/hasankaankahraman)
