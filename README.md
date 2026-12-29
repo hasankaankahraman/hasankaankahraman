@@ -2,13 +2,21 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.svg">
-  <img src="assets/title-light.svg" width="100%" alt="Hasan Kaan Kahraman. Apps for every screen.">
+  <img src="assets/title-light.svg" width="100%" alt="Hasan Kaan Kahraman. Software, 3D and good coffee.">
 </picture>
 
-I’m a mobile developer in Turkey. I work mostly with Flutter,
-and with Swift and Kotlin for native apps.
+I’m a software engineer and technical artist in Turkey.<br>
+I build mobile and web apps, real-time 3D and simulations.
 
-[Website](https://kaanstudio.com.tr) &nbsp;&nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/hasankaan/) &nbsp;&nbsp;&nbsp; [X](https://x.com/k44nkahraman) &nbsp;&nbsp;&nbsp; [Instagram](https://instagram.com/hasankaankahraman)
+[Website](https://kaanstudio.com.tr) &nbsp;&nbsp;&nbsp; [CV](https://kaanstudio.com.tr/cv) &nbsp;&nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/hasankaan/) &nbsp;&nbsp;&nbsp; [X](https://x.com/k44nkahraman) &nbsp;&nbsp;&nbsp; [Instagram](https://instagram.com/hasankaankahraman)
+
+<br><br>
+
+### Open to new opportunities.
+
+Software, 3D, or a role that needs both.
+
+[Get in touch](mailto:hasankaankahraman0@gmail.com)
 
 <br><br>
 
@@ -33,30 +41,44 @@ The open-source video editor, packaged as an app that runs entirely on your Mac.
 
 <br><br>
 
-### What I work with
+### What I do
 
-**Apps**<br>
-Flutter, Dart, Swift, Kotlin, React
+**Mobile**<br>
+Flutter, React Native, Swift, Kotlin
 
-**Architecture**<br>
-Clean Architecture, MVVM, Bloc, Riverpod
+**Web**<br>
+React, Next.js, TypeScript, Node.js
 
-**Data**<br>
-Firebase, MongoDB, REST, GraphQL, WebSockets
+**Real-time 3D**<br>
+Unity, Three.js, WebGL, Blender
 
-**Delivery**<br>
-Automated tests, GitHub Actions, Codemagic, Fastlane
+**Simulation and AR**<br>
+Digital twins, cloth simulation, Lens Studio
 
-**Design**<br>
-Figma, Photoshop
+**Backend**<br>
+Firebase, Supabase, MySQL
 
 <br><br>
 
-### Let’s build something.
+### Where I’ve worked
 
-Open to freelance and remote work.
+**Atatech Software**<br>
+Software Engineer, now
 
-[Get in touch](mailto:hasankaankahraman0@gmail.com)
+**Orion Twin**<br>
+Technical Artist
+
+**Aselsan Konya**<br>
+Simulator Designer
+
+**TwinUp**<br>
+Lead 3D Artist
+
+I’m also doing a master’s in computer engineering at Necmettin Erbakan University.
+
+<br><br>
+
+<img src="assets/coffee.svg" width="100%" alt="One caramel filter coffee, please. Former part-time barista.">
 
 <br>
 
