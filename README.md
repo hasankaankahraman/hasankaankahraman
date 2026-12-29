@@ -6,7 +6,7 @@
 </picture>
 
 I’m a mobile developer in Turkey. I work mostly with Flutter,
-and with Swift and Kotlin when an app needs to get closer to the system.
+and with Swift and Kotlin for native apps.
 
 [Website](https://kaanstudio.com.tr) &nbsp;&nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/hasankaan/) &nbsp;&nbsp;&nbsp; [X](https://x.com/k44nkahraman) &nbsp;&nbsp;&nbsp; [Instagram](https://instagram.com/hasankaankahraman)
 
